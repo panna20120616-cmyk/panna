@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ステータスグラフ</title>
+
+<style>
+body {
+    font-family: sans-serif;
+    background-color: #ffe6f3;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.bar {
+    height: 20px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* 色 */
+.hp { background: #ff6b6b; }
+.mp { background: #6ba8ff; }
+.at { background: #ffd166; }
+
+.label {
+    text-align: left;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- パンナ -->
+<div class="card">
+<h2>パンナ</h2>
+
+<div class="label">HP 1%</div>
+<div class="bar"><div class="fill hp" style="width:1%"></div></div>
+
+<div class="label">MP 0%</div>
+<div class="bar"><div class="fill mp" style="width:0%"></div></div>
+
+<div class="label">攻撃力 4%</div>
+<div class="bar"><div class="fill at" style="width:4%"></div></div>
+</div>
+
+<!-- ネムダイヤ -->
+<div class="card">
+<h2>ネムダイヤ</h2>
+
+<div class="label">HP 2%</div>
+<div class="bar"><div class="fill hp" style="width:2%"></div></div>
+
+<div class="label">MP 0%</div>
+<div class="bar"><div class="fill mp" style="width:0%"></div></div>
+
+<div class="label">攻撃力 2%</div>
+<div class="bar"><div class="fill at" style="width:2%"></div></div>
+</div>
+
+<!-- 1くん -->
+<div class="card">
+<h2>1くん</h2>
+
+<div class="label">HP 100%</div>
+<div class="bar"><div class="fill hp" style="width:100%"></div></div>
+
+<div class="label">MP 99.99%</div>
+<div class="bar"><div class="fill mp" style="width:99.99%"></div></div>
+
+<div class="label">攻撃力 70%</div>
+<div class="bar"><div class="fill at" style="width:70%"></div></div>
+</div>
+
+<a href="パンナ親.html">
+    <button>戻る→</button>
+</a>
+
+</body>
+</html>
